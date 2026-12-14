@@ -1,5 +1,4 @@
-# ournightsky-live
-The page behind the Our Night Sky 24/7 YouTube live stream (@OurNightSkyUs).
-Served by an Oracle Cloud Always Free server that pulls this repo every 2 minutes. See CLAUDE.md for how updates ship.
+# SUPERSEDED: do not edit this repo
 
-Last sync test: 2026-12-14T20:42:11Z
+The live stream page and the server scripts moved to **NAGOHUSA/OurNightSky_IMAGES, branch `live-stream`**
+(on 2026-12-14). The Oracle stream server pulls that branch, not this repo. Changes made here do nothing.
